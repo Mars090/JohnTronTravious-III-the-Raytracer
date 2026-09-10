@@ -1,6 +1,6 @@
 # JohnTonTravious III
 
-A physically based ray/path tracing renderer designed to simulate realistic light behavior across diverse scenes while remaining accessible, flexible, and easy to experiment with.
+A ray/path tracing renderer designed to simulate realistic light behavior across diverse scenes while remaining accessible, flexible, and easy to experiment with.
 
 ---
 
