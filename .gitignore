@@ -1,0 +1,6 @@
+render
+renderCornell
+renderPastel
+renderRandom
+*.o
+.DS_Store
